@@ -1,0 +1,117 @@
+{
+  "rows_loaded": 8025,
+  "rows_after_cleaning": 7970,
+  "train_rows": 5977,
+  "test_rows": 1993,
+  "rf_test_accuracy": 0.9934771700953337,
+  "rf_report": {
+    "Normal": {
+      "precision": 0.9942816297355254,
+      "recall": 0.9964183381088825,
+      "f1-score": 0.9953488372093023,
+      "support": 1396.0
+    },
+    "DoS": {
+      "precision": 1.0,
+      "recall": 0.9748953974895398,
+      "f1-score": 0.9872881355932204,
+      "support": 239.0
+    },
+    "PortScan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 199.0
+    },
+    "BruteForce": {
+      "precision": 0.9691358024691358,
+      "recall": 0.9874213836477987,
+      "f1-score": 0.9781931464174455,
+      "support": 159.0
+    },
+    "accuracy": 0.9934771700953337,
+    "macro avg": {
+      "precision": 0.9908543580511653,
+      "recall": 0.9896837798115553,
+      "f1-score": 0.990207529804992,
+      "support": 1993.0
+    },
+    "weighted avg": {
+      "precision": 0.9935322366800733,
+      "recall": 0.9934771700953337,
+      "f1-score": 0.993477948535544,
+      "support": 1993.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1391,
+      0,
+      0,
+      5
+    ],
+    [
+      6,
+      233,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      199,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      157
+    ]
+  ],
+  "binary_metrics": {
+    "precision": 0.9915824915824916,
+    "recall": 0.9865996649916248,
+    "f1": 0.9890848026868178,
+    "accuracy": 0.9934771700953337
+  },
+  "iso_vs_simulated_labels": {
+    "precision": 0.37641154328732745,
+    "recall": 0.12562814070351758,
+    "f1": 0.18838304552590268
+  },
+  "iso_flagged": 797,
+  "iso_flagged_pct": 10.0,
+  "rf_attack_predicted": 2403,
+  "rf_normal_predicted": 5567,
+  "suspicious_total": 2898,
+  "feature_importance": {
+    "Total_Fwd_Packets": 0.2396,
+    "Total_Bwd_Bytes": 0.1601,
+    "Destination_Port": 0.1305,
+    "Total_Bwd_Packets": 0.121,
+    "Total_Fwd_Bytes": 0.107,
+    "Flow_Duration": 0.0855,
+    "Packet_Length_Mean": 0.0477,
+    "Flow_IAT_Mean": 0.0334,
+    "Flow_Bytes_per_s": 0.0295,
+    "Flow_Packets_per_s": 0.0294,
+    "Packet_Length_Std": 0.0105,
+    "Proto_TCP": 0.0037,
+    "Proto_UDP": 0.0022,
+    "Proto_ICMP": 0.0
+  },
+  "iso_flag_rate_by_class": {
+    "BruteForce": 0.0,
+    "DoS": 0.1895,
+    "Normal": 0.089,
+    "PortScan": 0.1495
+  },
+  "true_class_counts": {
+    "Normal": 5582,
+    "DoS": 955,
+    "PortScan": 796,
+    "BruteForce": 637
+  },
+  "threshold": 0.48662473591975663
+}
